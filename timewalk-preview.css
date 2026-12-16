@@ -70,6 +70,13 @@
 
 #top .timewalk-links a span { margin-left: .35em; color: var(--tw-amber); }
 
+img.profile[src$="t-act-profile-warehouse.jpg"] {
+  aspect-ratio: 4 / 5;
+  height: auto;
+  object-fit: cover;
+  object-position: 50% 61%;
+}
+
 #top .timewalk-emblem {
   position: relative;
   isolation: isolate;
